@@ -54,7 +54,7 @@ Não há dependências externas, por isso não é preciso `pip install`.
 How to clone your project
 
 ```bash
-git clone your-project-url-in-github
+git clone [https://github.com/<karlafelopes>/<gestaoBiblioteca_py](https://github.com/karlafelopes/gestaoBiblioteca_py.git)
 ```
 
 <h3>Environment Variables</h2>
